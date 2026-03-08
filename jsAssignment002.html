@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <script src="jsAssignment002.js" defer></script>
+  <link rel="stylesheet" href="jsAssignment002.css">
+</head>
+
+<body>
+  <div>
+    <div class="mainDiv">
+      <div>
+        <div class="search">
+          <div>
+            <svg class="search-icon" viewBox="0 0 24 24">
+              <path
+                d="M15.5 14h-.79l-.28-.27A6.471 6.471 0 0 0 16 9.5 6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z" />
+            </svg>
+          </div>
+          <input type="search" placeholder="Search for a city...">
+          <button class="getBtn">
+            <svg width="60" height="60" viewBox="0 0 60 60" xmlns="http://www.w3.org/2000/svg">
+              <!-- Background circle -->
+              <circle cx="30" cy="30" r="28" fill="#00BCD4">
+                <animate attributeName="r" values="28;30;28" dur="0.3s" begin="mouseover" />
+                <animate attributeName="r" values="30;28;30" dur="0.3s" begin="mouseout" />
+              </circle>
+
+              <!-- Arrow -->
+              <g transform="translate(30, 30)">
+                <path d="M-8 -12 L-8 12 L8 0 Z" fill="white">
+                  <animateTransform attributeName="transform" type="translate" values="2,0; 0,0; 2,0" dur="1.5s"
+                    repeatCount="indefinite" />
+                </path>
+              </g>
+
+              <!-- Rotating dots -->
+              <g fill="white" opacity="0.6">
+                <circle cx="30" cy="5" r="2">
+                  <animateTransform attributeName="transform" type="rotate" from="0 30 30" to="360 30 30" dur="3s"
+                    repeatCount="indefinite" />
+                </circle>
+                <circle cx="55" cy="30" r="2">
+                  <animateTransform attributeName="transform" type="rotate" from="0 30 30" to="360 30 30" dur="3s"
+                    begin="0.75s" repeatCount="indefinite" />
+                </circle>
+                <circle cx="30" cy="55" r="2">
+                  <animateTransform attributeName="transform" type="rotate" from="0 30 30" to="360 30 30" dur="3s"
+                    begin="1.5s" repeatCount="indefinite" />
+                </circle>
+                <circle cx="5" cy="30" r="2">
+                  <animateTransform attributeName="transform" type="rotate" from="0 30 30" to="360 30 30" dur="3s"
+                    begin="2.25s" repeatCount="indefinite" />
+                </circle>
+              </g>
+            </svg>
+          </button>
+        </div>
+      </div>
+      <div class="mainContent">
+        
+      </div>
+    </div>
+  </div>
+</body>
+
+</html>
+
+
+
+
+
+
+
+
+
